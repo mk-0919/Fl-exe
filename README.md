@@ -34,9 +34,11 @@ npm test
 npm run build
 ```
 
-## Cloudflare Pages デプロイ設定
+## Cloudflare Workers デプロイ設定
 
-- **Framework preset**: `Vite`（または `None`）
+Static Assets 設定は [wrangler.jsonc](./wrangler.jsonc) で管理しています。
+
+- **Root directory**: `/`
 - **Build command**: `npm run build`
-- **Build output directory**: `dist`
-- **環境変数**: `NODE_VERSION` = `22`
+- **Deploy command**: `npx wrangler deploy`
+- **Build variables**: `NODE_VERSION` = `22`

@@ -97,7 +97,7 @@ SEO 用静的ページと高機能エディタを 1 リポジトリ・1 ビル�
   - **企業・教育機関**: 有料ライセンス必須 ＋ 広告完全非表示（団体複数台ライセンス・領収書発行対応を想定）。
 - **ライセンス方式**:
   - ユーザー DB・ログインは持たず、Lemon Squeezy または Polar 等のライセンスキー発行＋API検証を利用。
-  - API キー保護のため、極小のサーバーレス関数（Cloudflare Pages Functions）をプロキシとして 1 本配置。
+  - API キー保護のため、極小のサーバーレス関数（Cloudflare Workers 上の同一 Worker 内プロキシハンドラ 1 本）を配置。
 - **広告非表示の実装制約**:
   - CSS による `display: none` 隠蔽は禁止。**ライセンス有効時は広告タグ・広告スクリプト自体を DOM に一切出力しない**こと。
 
@@ -117,4 +117,4 @@ SEO 用静的ページと高機能エディタを 1 リポジトリ・1 ビル�
   - バリデーション強化・`localStorage` 自動保存・JSON 入出力
 - **Phase 3（公開・集客・収益化）**:
   - サンプル集・使い方ガイド・規約/特商法静的ページの充実
-  - Google AdSense（条件付きDOMマウント）＋ Cloudflare Pages Functions ライセンス検証プロキシ
+  - Google AdSense（条件付きDOMマウント）＋ Cloudflare Workers ライセンス検証プロキシ

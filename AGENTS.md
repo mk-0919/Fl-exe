@@ -13,11 +13,12 @@
 - **フロントエンド**: Vite (MPA構成) + React 19 + TypeScript (strict) + Tailwind CSS v4
 - **フローチャートUI**: `@xyflow/react`
 - **テスト / Lint**: Vitest + ESLint (Flat Config)
-- **ホスティング**: Cloudflare Pages（出力先 `dist`）
+- **ホスティング**: Cloudflare Workers（Static Assets / `wrangler.jsonc`、出力先 `dist`）
 
 ```text
 ├── index.html                  # LP（トップページ）エントリ
 ├── app/index.html              # エディタ本体（/app/）エントリ
+├── wrangler.jsonc              # Cloudflare Workers (Static Assets) 設定
 ├── docs/spec.md                # プロダクト要件・設計仕様書
 ├── src/
 │   ├── engine/                 # 【UI非依存】純粋TypeScript実行エンジン

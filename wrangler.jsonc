@@ -1,0 +1,9 @@
+{
+  // Cloudflare Workers (Static Assets) デプロイ設定
+  // Vite MPA ビルド出力（dist/index.html, dist/app/index.html）を静的配信する
+  "name": "fl-exe",
+  "compatibility_date": "2025-10-01",
+  "assets": {
+    "directory": "./dist"
+  }
+}
